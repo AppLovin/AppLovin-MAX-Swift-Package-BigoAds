@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/bigo-ads/BigoADS-Swift-Package.git", exact: "6.2.0")
+        .package(url: "https://github.com/bigo-ads/BigoADS-Swift-Package.git", exact: "6.3.0")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationBigoAdsAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bigoads-adapter/AppLovinMediationBigoAdsAdapter-6.2.0.0.zip",
-            checksum: "58ceba868ce8f5af31aaeb62082e5679952ee64c62de7d57d910d862612d6b81"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bigoads-adapter/AppLovinMediationBigoAdsAdapter-6.3.0.0.zip",
+            checksum: "3fff493f17aa68ac770e1469a20ce4bb89f98db0d4bb3b362e008444b572a230"
         )
     ]
 )
